@@ -1,0 +1,11 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]: E-E-A-T
+  - heading "Em 2026, o diferencial não é ter um site. É ter um site que o Google confia." [level=1] [ref=e4]:
+    - text: Em 2026, o diferencial não é ter um site. É ter um site que
+    - emphasis [ref=e5]: o Google confia
+    - text: .
+  - paragraph [ref=e6]:
+    - strong [ref=e7]: Experience. Expertise. Authoritativeness. Trustworthiness.
+    - text: É construída com conteúdo assinado, específico, atualizado e coerente com a identidade real do negócio. Quem ignorou em 2025 está colhendo os resultados agora. Quem corrigir em 2026 ainda tem janela de recuperação.
+  - generic [ref=e8]: "@aqsolutions.ag"
+  - generic [ref=e9]: 09 / 10

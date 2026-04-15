@@ -1,0 +1,92 @@
+pipeline:
+  squad: instagram-content-squad
+  version: "1.0.0"
+  
+  steps:
+    - step: 1
+      name: research-focus-checkpoint
+      type: checkpoint
+      file: ./steps/step-01-research-focus-checkpoint.md
+      outputFile: squads/instagram-content-squad/output/research-focus.md
+
+    - step: 2
+      name: research-news
+      type: agent
+      agent: felipe-fonte
+      execution: subagent
+      model_tier: fast
+      file: ./steps/step-02-research-news.md
+      inputFile: squads/instagram-content-squad/output/research-focus.md
+      outputFile: squads/instagram-content-squad/output/research-news.md
+
+    - step: 3
+      name: news-selection-checkpoint
+      type: checkpoint
+      file: ./steps/step-03-news-selection-checkpoint.md
+      outputFile: squads/instagram-content-squad/output/news-selection.md
+
+    - step: 4
+      name: generate-angles
+      type: agent
+      agent: catarina-carrossel
+      execution: inline
+      file: ./steps/step-04-generate-angles.md
+      inputFile: squads/instagram-content-squad/output/news-selection.md
+      outputFile: squads/instagram-content-squad/output/angles.md
+
+    - step: 5
+      name: angle-selection-checkpoint
+      type: checkpoint
+      file: ./steps/step-05-angle-selection-checkpoint.md
+      outputFile: squads/instagram-content-squad/output/angle-selection.md
+
+    - step: 6
+      name: create-instagram-feed
+      type: agent
+      agent: catarina-carrossel
+      execution: subagent
+      model_tier: powerful
+      format: instagram-feed
+      file: ./steps/step-06-create-instagram-feed.md
+      inputFile: squads/instagram-content-squad/output/angle-selection.md
+      outputFile: squads/instagram-content-squad/output/feed-post.md
+
+    - step: 7
+      name: create-instagram-reels
+      type: agent
+      agent: roberto-roteiro
+      execution: subagent
+      model_tier: powerful
+      format: instagram-reels
+      file: ./steps/step-07-create-instagram-reels.md
+      inputFile: squads/instagram-content-squad/output/angle-selection.md
+      outputFile: squads/instagram-content-squad/output/reel-script.md
+
+    - step: 8
+      name: content-approval-checkpoint
+      type: checkpoint
+      file: ./steps/step-08-content-approval-checkpoint.md
+      outputFile: squads/instagram-content-squad/output/content-approval.md
+
+    - step: 9
+      name: review-content
+      type: agent
+      agent: viviane-veredito
+      execution: inline
+      on_reject: 6
+      file: ./steps/step-09-review-content.md
+      inputFile: squads/instagram-content-squad/output/content-approval.md
+      outputFile: squads/instagram-content-squad/output/review.md
+
+    - step: 10
+      name: final-approval-checkpoint
+      type: checkpoint
+      file: ./steps/step-10-final-approval-checkpoint.md
+      outputFile: squads/instagram-content-squad/output/final-approval.md
+
+  checkpoints:
+    - step: 1
+    - step: 3
+    - step: 5
+    - step: 8
+    - step: 10

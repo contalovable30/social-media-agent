@@ -1,0 +1,5 @@
+id,name,title,icon,execution,path
+felipe-fonte,Felipe Fonte,Pesquisador de Notícias e Tendências,🔍,subagent,./agents/felipe-fonte.agent.md
+catarina-carrossel,Catarina Carrossel,Criadora de Posts para Instagram Feed,🎠,inline,./agents/catarina-carrossel.agent.md
+roberto-roteiro,Roberto Roteiro,Criador de Scripts para Instagram Reels,🎬,subagent,./agents/roberto-roteiro.agent.md
+viviane-veredito,Viviane Veredito,Revisora de Qualidade de Conteúdo,✅,inline,./agents/viviane-veredito.agent.md

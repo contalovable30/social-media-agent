@@ -1,0 +1,19 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: Seu concorrente está levando seus clientes.
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - generic [ref=e7]: ✕
+        - generic [ref=e8]: Site amador
+        - generic [ref=e9]: Produto bom, mas ninguém confia o suficiente pra comprar.
+      - generic [ref=e10]:
+        - generic [ref=e11]: ✓
+        - generic [ref=e12]: Site profissional
+        - generic [ref=e13]: Mesmo produto, mas o visual passa segurança.
+    - generic [ref=e14]:
+      - text: 50% das pessoas formam opinião pelo visual do site.
+      - text: Aparência vende antes do vendedor.
+  - generic [ref=e15]: E é aqui que tudo muda...
+  - generic [ref=e16]:
+    - generic [ref=e17]: "@aqsolutions.ag"
+    - generic [ref=e18]: →

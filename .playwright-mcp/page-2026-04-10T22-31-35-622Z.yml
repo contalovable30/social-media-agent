@@ -1,0 +1,26 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e2]: Você usou algum desses?
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - img [ref=e5]
+      - generic [ref=e7]: ChatGPT
+    - generic [ref=e8]:
+      - img "Claude" [ref=e9]
+      - generic [ref=e10]: Claude
+    - generic [ref=e11]:
+      - img "Gemini" [ref=e12]
+      - generic [ref=e13]: Gemini
+    - generic [ref=e14]:
+      - img "v0" [ref=e15]
+      - generic [ref=e16]: v0
+    - generic [ref=e17]:
+      - img "Bolt" [ref=e18]
+      - generic [ref=e19]: Bolt
+    - generic [ref=e20]:
+      - img "Cursor" [ref=e21]
+      - generic [ref=e22]: Cursor
+  - paragraph [ref=e23]:
+    - text: O problema não é a ferramenta.
+    - text: É como ela foi usada.
+  - generic [ref=e24]: "@aqsolutions.ag"
+  - generic [ref=e25]: 02 / 10

@@ -1,0 +1,11 @@
+- generic [active] [ref=e1]:
+  - heading "O Google consegue detectar conteúdo gerado por IA genérica. E ele penaliza." [level=1] [ref=e3]:
+    - text: O Google consegue detectar conteúdo gerado por
+    - emphasis [ref=e4]: IA genérica
+    - text: . E ele penaliza.
+  - paragraph [ref=e5]:
+    - text: "Desde a atualização de março de 2024, o critério não é \"foi escrito por IA?\" — é \"esse conteúdo tem profundidade real, autoria verificável e atende genuinamente o usuário?\". Conteúdo gerado em massa por IA genérica falha nos três. Pesquisa da Search Engine Land com 1.200 empresas confirmou:"
+    - strong [ref=e6]: 78% reportaram queda de tráfego orgânico
+    - text: em 12 meses.
+  - generic [ref=e7]: "@aqsolutions.ag"
+  - generic [ref=e8]: 02 / 10

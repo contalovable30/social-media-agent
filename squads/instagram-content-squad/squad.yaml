@@ -1,0 +1,44 @@
+squad:
+  code: instagram-content-squad
+  name: Instagram Content Squad
+  description: Produção de posts para Feed e Reels do Instagram da AQ Solutions
+  icon: 📸
+  version: "1.0.0"
+  created: "2026-04-10"
+  language: "Português (Brasil)"
+
+agents:
+  - id: felipe-fonte
+    name: Felipe Fonte
+    file: ./agents/felipe-fonte.agent.md
+  - id: catarina-carrossel
+    name: Catarina Carrossel
+    file: ./agents/catarina-carrossel.agent.md
+  - id: roberto-roteiro
+    name: Roberto Roteiro
+    file: ./agents/roberto-roteiro.agent.md
+  - id: viviane-veredito
+    name: Viviane Veredito
+    file: ./agents/viviane-veredito.agent.md
+
+skills:
+  - web_search
+  - web_fetch
+  - image-creator
+  - template-designer
+
+data:
+  - pipeline/data/research-brief.md
+  - pipeline/data/domain-framework.md
+  - pipeline/data/quality-criteria.md
+  - pipeline/data/output-examples.md
+  - pipeline/data/anti-patterns.md
+  - pipeline/data/tone-of-voice.md
+
+pipeline:
+  file: ./pipeline/pipeline.yaml
+  steps: 10
+  checkpoints: 5
+  formats:
+    - instagram-feed
+    - instagram-reels

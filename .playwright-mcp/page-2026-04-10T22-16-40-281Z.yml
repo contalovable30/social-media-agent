@@ -1,0 +1,19 @@
+- generic [active] [ref=e1]:
+  - heading "O que fazer se você já publicou conteúdo gerado por IA no seu site." [level=1] [ref=e3]
+  - generic [ref=e4]:
+    - generic [ref=e5]: "01"
+    - generic [ref=e6]:
+      - paragraph [ref=e7]: Auditoria de conteúdo
+      - paragraph [ref=e8]: Página por página — identificar o que performa e o que afunda.
+  - generic [ref=e9]:
+    - generic [ref=e10]: "02"
+    - generic [ref=e11]:
+      - paragraph [ref=e12]: Reescrever com estratégia
+      - paragraph [ref=e13]: Priorizar home, serviços e blog principal com conteúdo real.
+  - generic [ref=e14]:
+    - generic [ref=e15]: "03"
+    - generic [ref=e16]:
+      - paragraph [ref=e17]: Migração gradual
+      - paragraph [ref=e18]: Não deletar tudo de uma vez — redirecionamentos corretos são essenciais.
+  - generic [ref=e19]: "@aqsolutions.ag"
+  - generic [ref=e20]: 08 / 10

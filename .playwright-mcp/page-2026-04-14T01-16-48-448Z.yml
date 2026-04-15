@@ -1,0 +1,7 @@
+- generic [ref=e2]:
+  - generic [ref=e5]: 100%
+  - generic [ref=e6]: das imagens carregam antes de serem vistas
+  - generic [ref=e7]:
+    - text: Seu site carrega todas as imagens.
+    - text: Mesmo as que ninguém vê.
+  - generic [ref=e8]: "@aqsolutions.ag"

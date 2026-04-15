@@ -1,0 +1,28 @@
+squad_code: "instagram-content-squad"
+purpose: "Produção de conteúdo para Instagram (posts e reels) — posts, carrosséis, threads"
+domain: "content"
+
+company:
+  name: "AQ Solutions"
+  tone: "Profissional, orientado a resultados, moderno e direto"
+  products: "Criação de sites, Landing pages, E-commerce, Performance e SEO"
+
+language: "Português (Brasil)"
+
+context:
+  audience: "Público geral"
+  platforms: "Instagram Feed, Instagram Reels"
+  tone: "Profissional, que gera interesse"
+
+tools_needed:
+  - "image-creator"
+  - "template-designer"
+  - "instagram-publisher"
+
+investigation:
+  enabled: false
+  profiles: []
+
+target_formats:
+  - "instagram-feed"
+  - "instagram-reels"

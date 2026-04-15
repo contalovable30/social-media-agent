@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e2]: O problema
+  - heading "Não é a IA. É a falta de contexto." [level=1] [ref=e3]:
+    - text: Não é a IA.
+    - text: É a falta de
+    - text: contexto.
+  - paragraph [ref=e4]:
+    - text: IA genérica produz a
+    - strong [ref=e5]: média de todos os negócios
+    - text: — não o seu. Sem briefing, sem persona, sem estratégia.
+  - generic [ref=e6]: "@aqsolutions.ag"
+  - generic [ref=e7]: 03 / 10

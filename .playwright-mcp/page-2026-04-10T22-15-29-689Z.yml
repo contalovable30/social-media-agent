@@ -1,0 +1,9 @@
+- generic [active] [ref=e1]:
+  - heading "O problema não é a IA. É a IA sem briefing + estratégia + revisão humana." [level=1] [ref=e3]:
+    - text: O problema não é a IA. É a IA sem
+    - emphasis [ref=e4]: briefing + estratégia + revisão humana
+    - text: .
+  - paragraph [ref=e5]: IA com contexto real, persona definida e revisão especializada produz conteúdo de alta qualidade que performa.
+  - generic [ref=e6]: Empresas que cresceram tráfego em 2025 usaram IA como ferramenta de aceleração — não como substituto de estratégia.
+  - generic [ref=e7]: "@aqsolutions.ag"
+  - generic [ref=e8]: 05 / 10

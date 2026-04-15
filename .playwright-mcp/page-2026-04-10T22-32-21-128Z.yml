@@ -1,0 +1,19 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e2]: 3 sinais
+  - generic [ref=e3]:
+    - generic [ref=e4]: "01"
+    - paragraph [ref=e5]:
+      - text: Texto que não diz nada específico
+      - generic [ref=e6]: Poderia ser de qualquer empresa.
+  - generic [ref=e7]:
+    - generic [ref=e8]: "02"
+    - paragraph [ref=e9]:
+      - text: Zero dados ou casos reais
+      - generic [ref=e10]: Só afirmações genéricas.
+  - generic [ref=e11]:
+    - generic [ref=e12]: "03"
+    - paragraph [ref=e13]:
+      - text: Todas as páginas idênticas
+      - generic [ref=e14]: Mesmo tom, mesmo ritmo. O Google percebe.
+  - generic [ref=e15]: "@aqsolutions.ag"
+  - generic [ref=e16]: 04 / 10

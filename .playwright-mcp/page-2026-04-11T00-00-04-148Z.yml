@@ -1,0 +1,30 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: AQ SOLUTIONS
+    - generic [ref=e5]: Editorial
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: 0.4s
+        - generic [ref=e10]: Tempo de carga
+      - generic [ref=e11]:
+        - generic [ref=e12]: 3x
+        - generic [ref=e13]: Mais citações
+    - generic [ref=e14]: Velocidade define quem a IA cita. Abaixo de 0.4s, 3x mais citações.
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]: ✓
+        - text: Servidor otimizado
+      - generic [ref=e18]:
+        - generic [ref=e19]: ✓
+        - text: Compressão avançada
+      - generic [ref=e20]:
+        - generic [ref=e21]: ✓
+        - text: Código limpo
+      - generic [ref=e22]:
+        - generic [ref=e23]: ✓
+        - text: Core Web Vitals no verde
+    - generic [ref=e24]: "Fonte: SE Ranking"
+  - generic [ref=e25]:
+    - generic [ref=e27]: "@aqsolutions.ag"
+    - generic [ref=e28]: ARRASTE →

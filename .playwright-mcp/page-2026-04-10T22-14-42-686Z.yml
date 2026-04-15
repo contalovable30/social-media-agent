@@ -1,0 +1,11 @@
+- generic [active] [ref=e1]:
+  - heading "IA genérica não conhece seu negócio. Ela conhece a média de todos os negócios." [level=1] [ref=e3]:
+    - text: IA genérica não conhece
+    - emphasis [ref=e4]: seu negócio
+    - text: . Ela conhece a média de todos os negócios.
+  - paragraph [ref=e5]:
+    - text: "Ferramentas como ChatGPT sem contexto específico produzem conteúdo estatisticamente provável — não estrategicamente correto para você. Seu público-alvo, sua proposta de valor, sua diferenciação: tudo some. O resultado é uma página que parece um site, mas"
+    - strong [ref=e6]: não converte, não posiciona e não é indexada com autoridade
+    - text: . Você pagou para publicar mediocridade em escala.
+  - generic [ref=e7]: "@aqsolutions.ag"
+  - generic [ref=e8]: 03 / 10

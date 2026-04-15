@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e2]: A distinção
+  - heading "IA com estratégia performa." [level=1] [ref=e3]:
+    - text: IA com
+    - text: estratégia
+    - text: performa.
+  - paragraph [ref=e4]:
+    - text: Quem cresceu tráfego em 2025 usou IA como
+    - strong [ref=e5]: acelerador
+    - text: — não como substituto de pensar.
+  - generic [ref=e6]: "@aqsolutions.ag"
+  - generic [ref=e7]: 05 / 10

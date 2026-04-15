@@ -1,0 +1,13 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: 0,05
+  - generic [ref=e3]: s
+  - generic [ref=e5]:
+    - generic [ref=e6]: Dados reais
+    - generic [ref=e7]: 75% dos clientes julgam sua empresa em 0,05 segundos.
+    - generic [ref=e8]:
+      - text: E a decisão não é sobre o que você vende.
+      - text: É sobre como seu site parece.
+  - generic [ref=e9]: Mas o pior nem é isso...
+  - generic [ref=e10]:
+    - generic [ref=e11]: "@aqsolutions.ag"
+    - generic [ref=e12]: →

@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: Checklist
+    - generic [ref=e5]: "3 sinais de que seu site está espantando clientes:"
+    - generic [ref=e6]:
+      - generic [ref=e9]: Demora mais de 3 segundos pra carregar
+      - generic [ref=e12]: Não funciona direito no celular
+      - generic [ref=e15]: O visual não combina com o tamanho do seu negócio
+    - generic [ref=e16]: Se você marcou pelo menos um, está perdendo dinheiro agora.
+  - generic [ref=e17]:
+    - generic [ref=e18]: "@aqsolutions.ag"
+    - generic [ref=e19]: →

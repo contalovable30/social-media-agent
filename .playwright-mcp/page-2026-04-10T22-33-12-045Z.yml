@@ -1,0 +1,9 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "50"
+  - generic [ref=e3]: "% de queda em leads"
+  - paragraph [ref=e5]:
+    - text: É o cliente que
+    - strong [ref=e6]: não chegou
+    - text: . A proposta que não foi pedida. A venda que não aconteceu.
+  - generic [ref=e7]: "@aqsolutions.ag"
+  - generic [ref=e8]: 06 / 10

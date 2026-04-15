@@ -1,0 +1,19 @@
+- generic [active] [ref=e1]:
+  - heading "3 sinais de que seu site foi feito com IA sem estratégia." [level=1] [ref=e3]
+  - generic [ref=e4]:
+    - generic [ref=e5]: "01"
+    - paragraph [ref=e6]:
+      - strong [ref=e7]: Parágrafos "completos" que não dizem nada
+      - text: específico sobre o que você oferece.
+  - generic [ref=e8]:
+    - generic [ref=e9]: "02"
+    - paragraph [ref=e10]:
+      - strong [ref=e11]: Ausência de dados reais,
+      - text: exemplos de clientes ou casos concretos — só afirmações genéricas.
+  - generic [ref=e12]:
+    - generic [ref=e13]: "03"
+    - paragraph [ref=e14]:
+      - strong [ref=e15]: Todas as páginas com o mesmo tom,
+      - text: ritmo e estrutura. O Google lê esses padrões.
+  - generic [ref=e16]: "@aqsolutions.ag"
+  - generic [ref=e17]: 04 / 10

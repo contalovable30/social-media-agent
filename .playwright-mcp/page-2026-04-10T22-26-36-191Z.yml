@@ -1,0 +1,8 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]: "78"
+  - generic [ref=e3]: "%"
+  - paragraph [ref=e5]:
+    - text: das empresas que usaram IA no site
+    - text: perderam tráfego orgânico.
+  - generic [ref=e6]: "@aqsolutions.ag"
+  - generic [ref=e7]: 01 / 10
